@@ -22,17 +22,17 @@ export default function ProjectModal({ project, onClose }) {
       onClick={onClose}
     >
       <div
-        className="w-full max-w-2xl bg-[#FAF9F6] border border-[#D6D3CD] p-6 sm:p-8 shadow-lg"
+        className="w-full max-w-2xl bg-[#0F172A] border border-[rgba(59,130,246,0.2)] p-6 sm:p-8 shadow-lg"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-start justify-between gap-4 border-b border-[#E5E5E0] pb-4">
+        <div className="flex items-start justify-between gap-4 border-b border-[rgba(59,130,246,0.2)] pb-4">
           <div>
-            <p className="font-mono text-xs uppercase tracking-wider text-[#0F4C5C]">
+            <p className="font-mono text-xs uppercase tracking-wider text-[#3B82F6]">
               {project.category}
             </p>
             <h3
               id="project-modal-title"
-              className="font-display text-3xl text-[#141413] mt-1"
+              className="font-display text-3xl text-[#F8FAFC] mt-1"
             >
               {project.title}
             </h3>
@@ -41,26 +41,26 @@ export default function ProjectModal({ project, onClose }) {
             type="button"
             onClick={onClose}
             aria-label="Close project details"
-            className="p-1.5 text-[#57534E] hover:text-[#141413] transition-colors cursor-pointer"
+            className="p-1.5 text-[#94A3B8] hover:text-[#F8FAFC] transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
         <div className="mt-5 space-y-5">
-          <p className="text-sm sm:text-base leading-relaxed text-[#292524]">
+          <p className="text-sm sm:text-base leading-relaxed text-[#F8FAFC]">
             {project.details}
           </p>
 
           {project.highlights && project.highlights.length > 0 && (
             <div>
-              <h4 className="font-mono text-xs uppercase tracking-wider text-[#57534E] mb-2">
+              <h4 className="font-mono text-xs uppercase tracking-wider text-[#94A3B8] mb-2">
                 Scope &amp; Implementation
               </h4>
-              <ul className="space-y-1.5 text-sm text-[#44403C]">
+              <ul className="space-y-1.5 text-sm text-[#CBD5E1]">
                 {project.highlights.map((item, idx) => (
                   <li key={idx} className="flex items-start gap-2.5">
-                    <span className="mt-2 w-1 h-1 bg-[#0F4C5C] shrink-0" />
+                    <span className="mt-2 w-1 h-1 bg-[#3B82F6] hover:bg-[#2563EB] shadow-[0_0_20px_rgba(59,130,246,0.25)] shrink-0" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -68,15 +68,15 @@ export default function ProjectModal({ project, onClose }) {
             </div>
           )}
 
-          <div className="pt-2 border-t border-[#E5E5E0]">
-            <h4 className="font-mono text-xs uppercase tracking-wider text-[#57534E] mb-2.5">
+          <div className="pt-2 border-t border-[rgba(59,130,246,0.2)]">
+            <h4 className="font-mono text-xs uppercase tracking-wider text-[#94A3B8] mb-2.5">
               Technologies
             </h4>
             <div className="flex flex-wrap gap-2">
               {project.technologies.map((tech) => (
                 <span
                   key={tech}
-                  className="font-mono text-xs px-2.5 py-1 border border-[#E5E5E0] bg-white text-[#141413]"
+                  className="font-mono text-xs px-2.5 py-1 border border-[rgba(59,130,246,0.2)] bg-[#1E293B] text-[#F8FAFC]"
                 >
                   {tech}
                 </span>

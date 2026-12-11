@@ -33,8 +33,8 @@ export default function Navbar() {
     <header
       className={`sticky top-0 z-50 transition-colors duration-200 ${
         scrolled
-          ? "bg-[#FAF9F6]/95 backdrop-blur-sm border-b border-[#E5E5E0]"
-          : "bg-[#FAF9F6] border-b border-transparent"
+          ? "bg-[#0F172A]/95 backdrop-blur-sm border-b border-[rgba(59,130,246,0.2)]"
+          : "bg-[#0F172A] border-b border-transparent"
       }`}
     >
       <nav
@@ -43,7 +43,7 @@ export default function Navbar() {
       >
         <a
           href="#home"
-          className="font-mono text-xs tracking-[0.18em] font-medium text-[#18181B] hover:text-[#0F5257] transition-colors"
+          className="font-mono text-xs tracking-[0.18em] font-medium text-[#F8FAFC] hover:text-[#22C55E] transition-colors"
         >
           {PERSONAL_INFO.wordmark}
         </a>
@@ -58,15 +58,15 @@ export default function Navbar() {
                   href={`#${item.id}`}
                   className={`relative py-1 text-sm transition-colors ${
                     isActive
-                      ? "text-[#18181B] font-medium"
-                      : "text-[#52525B] hover:text-[#18181B]"
+                      ? "text-[#F8FAFC] font-medium"
+                      : "text-[#CBD5E1] hover:text-[#F8FAFC]"
                   }`}
                 >
                   {item.label}
                   {isActive && (
                     <span
                       aria-hidden="true"
-                      className="absolute left-0 right-0 -bottom-0.5 h-[1.5px] bg-[#0F5257]"
+                      className="absolute left-0 right-0 -bottom-0.5 h-[1.5px] bg-[#3B82F6] hover:bg-[#2563EB] shadow-[0_0_20px_rgba(59,130,246,0.25)]"
                     />
                   )}
                 </a>
@@ -81,7 +81,7 @@ export default function Navbar() {
           onClick={() => setMobileOpen((prev) => !prev)}
           aria-label={mobileOpen ? "Close navigation menu" : "Open navigation menu"}
           aria-expanded={mobileOpen}
-          className="lg:hidden p-2 -mr-2 text-[#18181B] hover:text-[#0F5257] transition-colors"
+          className="lg:hidden p-2 -mr-2 text-[#F8FAFC] hover:text-[#22C55E] transition-colors"
         >
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
@@ -89,7 +89,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       {mobileOpen && (
-        <div className="lg:hidden border-b border-[#E4E4E7] bg-[#FAF9F6] px-6 py-4">
+        <div className="lg:hidden border-b border-[rgba(59,130,246,0.2)] bg-[#0F172A] px-6 py-4">
           <ul className="flex flex-col gap-3">
             {NAV_ITEMS.map((item) => {
               const isActive = activeSection === item.id;
@@ -100,8 +100,8 @@ export default function Navbar() {
                     onClick={() => setMobileOpen(false)}
                     className={`block py-1.5 text-sm ${
                       isActive
-                        ? "text-[#0F5257] font-medium"
-                        : "text-[#52525B] hover:text-[#18181B]"
+                        ? "text-[#22C55E] font-medium"
+                        : "text-[#CBD5E1] hover:text-[#F8FAFC]"
                     }`}
                   >
                     {item.label}
