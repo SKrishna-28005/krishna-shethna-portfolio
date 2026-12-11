@@ -120,7 +120,7 @@ export default function App() {
             </div>
 
             {/* Original Professional Photograph */}
-            <div className="lg:col-span-4 flex justify-start lg:justify-end">
+            <div className="lg:col-span-4 order-first flex justify-center">
               <div className="w-64 sm:w-72 lg:w-full max-w-[300px] border border-[rgba(59,130,246,0.2)] bg-[#1E293B] p-2">
                 <div className="aspect-[4/5] w-full overflow-hidden bg-[#1E293B]">
                   {!photoError ? (
