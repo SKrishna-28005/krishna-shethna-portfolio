@@ -312,11 +312,11 @@ export default function App() {
             </div>
 
             <div className="lg:col-span-8 space-y-5">
-              <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1">
+              <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-4">
                 <h3 className="text-lg font-semibold text-[#141413]">
                   {EDUCATION.degree}
                 </h3>
-                <span className="font-mono text-xs text-[#57534E]">
+                <span className="font-mono text-xs text-[#57534E] whitespace-nowrap shrink-0">
                   {EDUCATION.duration}
                 </span>
               </div>
