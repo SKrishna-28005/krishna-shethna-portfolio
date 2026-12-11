@@ -11,9 +11,9 @@ export const PERSONAL_INFO = {
   github: "https://github.com/SKrishna-28005",
   cgpa: "9.68/10",
   availability: "Available for AI/ML & Data Science Internships",
-  resumePath: "/Krishna_Shethna_Resume.pdf",
+  resumePath: `${import.meta.env.BASE_URL}Krishna_Shethna_Resume.pdf`,
   resumeFilename: "Krishna_Shethna_Resume.pdf",
-  photoPath: "/profile.jpg",
+  photoPath: `${import.meta.env.BASE_URL}profile.jpg`,
 };
 
 export const NAV_ITEMS = [
