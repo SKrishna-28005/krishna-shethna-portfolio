@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   ArrowUpRight,
   Download,
@@ -22,12 +22,41 @@ import {
 export default function App() {
   const [selectedProject, setSelectedProject] = useState(null);
   const [photoError, setPhotoError] = useState(false);
+  const [isLoading, setIsLoading] = useState(true);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setIsLoading(false), 650);
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
-    <div className="min-h-screen bg-[#E8DAB2] text-[#6B4226]">
-      <Navbar />
+    <div className="relative min-h-screen bg-[#E8DAB2] text-[#6B4226] overflow-x-hidden">
+      {/* Loading Animation */}
+      {isLoading && (
+        <div
+          aria-hidden="true"
+          className="fixed inset-0 z-[100] bg-[#E8DAB2] flex flex-col items-center justify-center gap-4 transition-opacity duration-500"
+        >
+          <span className="text-2xl font-bold tracking-tight text-[#6B4226]">
+            KISHU<span className="text-[#A45A3D]">.</span>
+          </span>
+          <div className="w-32 h-1 rounded-full bg-[#C4B6A6]/50 overflow-hidden">
+            <div className="h-full w-full bg-[#A45A3D] origin-left animate-pulse" />
+          </div>
+        </div>
+      )}
 
-      <main className="max-w-5xl mx-auto px-6">
+      {/* Subtle Warm Earth Geometric Background Shapes */}
+      <div aria-hidden="true" className="fixed inset-0 pointer-events-none overflow-hidden z-0">
+        <div className="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#D9BF77]/45 blur-3xl" />
+        <div className="absolute top-[38%] -left-28 w-80 h-80 rounded-[3rem] rotate-12 bg-[#C4B6A6]/35 blur-2xl" />
+        <div className="absolute bottom-12 right-[10%] w-72 h-72 rounded-full border border-[#A45A3D]/20 bg-[#A45A3D]/10 blur-2xl" />
+      </div>
+
+      <div className="relative z-10">
+        <Navbar />
+
+        <main className="max-w-5xl mx-auto px-6">
         {/* HERO SECTION */}
         <section
           id="home"
