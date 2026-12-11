@@ -43,7 +43,7 @@ export default function Navbar() {
       >
         <a
           href="#home"
-          className="font-mono text-xs tracking-[0.18em] font-medium text-[#6B4226] hover:text-[#6B4226] transition-colors"
+          className="font-sans text-xs tracking-[0.18em] font-medium text-[#6B4226] hover:text-[#6B4226] transition-colors"
         >
           {PERSONAL_INFO.wordmark}
         </a>

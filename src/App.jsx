@@ -37,8 +37,8 @@ export default function App() {
           aria-hidden="true"
           className="fixed inset-0 z-[100] bg-[#E8DAB2] flex flex-col items-center justify-center gap-4 transition-opacity duration-500"
         >
-          <span className="text-2xl font-bold tracking-tight text-[#6B4226]">
-            KISHU<span className="text-[#A45A3D]">.</span>
+          <span className="text-xl font-semibold tracking-tight text-[#6B4226] animate-pulse">
+            Krishna Shethna
           </span>
           <div className="w-32 h-1 rounded-full bg-[#C4B6A6]/50 overflow-hidden">
             <div className="h-full w-full bg-[#A45A3D] origin-left animate-pulse" />
@@ -150,8 +150,8 @@ export default function App() {
 
             {/* Original Professional Photograph */}
             <div className="lg:col-span-4 order-first flex justify-center">
-              <div className="w-64 sm:w-72 lg:w-full max-w-[300px] border border-[rgba(107,66,38,0.22)] bg-[#D9BF77] p-2">
-                <div className="aspect-[4/5] w-full overflow-hidden bg-[#D9BF77]">
+              <div className="w-64 sm:w-72 lg:w-full max-w-[300px]">
+                <div className="aspect-[4/5] w-full overflow-hidden rounded-2xl">
                   {!photoError ? (
                     <img
                       src={PERSONAL_INFO.photoPath}
@@ -224,7 +224,7 @@ export default function App() {
                       <h3 className="text-lg font-semibold text-[#6B4226]">
                         {exp.role}
                       </h3>
-                      <span className="font-mono text-xs text-[#8A6A52]">
+                      <span className="font-sans text-xs text-[#8A6A52]">
                         {exp.period}
                       </span>
                     </div>
@@ -267,7 +267,7 @@ export default function App() {
                 className="py-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start"
               >
                 <div className="lg:col-span-5 space-y-2">
-                  <p className="font-mono text-xs uppercase tracking-wider text-[#A45A3D]">
+                  <p className="font-sans text-xs uppercase tracking-wider text-[#A45A3D]">
                     {project.category}
                   </p>
                   <h3 className="font-display text-2xl sm:text-[1.85rem] leading-tight text-[#6B4226]">
@@ -276,7 +276,7 @@ export default function App() {
                   <button
                     type="button"
                     onClick={() => setSelectedProject(project)}
-                    className="inline-flex items-center gap-1 pt-2 text-xs font-mono uppercase tracking-wider text-[#6B4226] hover:text-[#A45A3D] transition-colors cursor-pointer"
+                    className="inline-flex items-center gap-1 pt-2 text-xs font-sans uppercase tracking-wider text-[#6B4226] hover:text-[#A45A3D] transition-colors cursor-pointer"
                   >
                     View Project Details
                     <ArrowUpRight className="w-3.5 h-3.5" />
@@ -292,7 +292,7 @@ export default function App() {
                     {project.technologies.map((tech) => (
                       <span
                         key={tech}
-                        className="font-mono text-xs px-2.5 py-1 bg-[#D9BF77] border border-[rgba(107,66,38,0.22)] text-[#6B4226]"
+                        className="font-sans text-xs px-2.5 py-1 bg-[#D9BF77] border border-[rgba(107,66,38,0.22)] text-[#6B4226]"
                       >
                         {tech}
                       </span>
@@ -319,7 +319,7 @@ export default function App() {
                   key={category.title}
                   className="grid grid-cols-1 sm:grid-cols-12 gap-2 sm:gap-4 pb-5 border-b border-[rgba(107,66,38,0.22)] last:border-b-0 last:pb-0"
                 >
-                  <h3 className="sm:col-span-4 font-mono text-xs uppercase tracking-wider text-[#8A6A52] pt-1">
+                  <h3 className="sm:col-span-4 font-sans text-xs uppercase tracking-wider text-[#8A6A52] pt-1">
                     {category.title}
                   </h3>
                   <p className="sm:col-span-8 text-sm sm:text-base text-[#6B4226] leading-relaxed">
@@ -345,7 +345,7 @@ export default function App() {
                 <h3 className="text-lg font-semibold text-[#6B4226]">
                   {EDUCATION.degree}
                 </h3>
-                <span className="font-mono text-xs text-[#8A6A52] whitespace-nowrap shrink-0">
+                <span className="font-sans text-xs text-[#8A6A52] whitespace-nowrap shrink-0">
                   {EDUCATION.duration}
                 </span>
               </div>
@@ -354,7 +354,7 @@ export default function App() {
                 {EDUCATION.institution}
               </p>
 
-              <p className="text-sm font-mono">
+              <p className="text-sm font-sans">
                 <span className="text-[#8A6A52]">CGPA: </span>
                 <span className="font-semibold text-[#A45A3D]">
                   {EDUCATION.cgpa}
@@ -384,7 +384,7 @@ export default function App() {
                     <span className="text-sm sm:text-base font-medium text-[#6B4226]">
                       {cert.name}
                     </span>
-                    <span className="font-mono text-xs text-[#8A6A52] shrink-0">
+                    <span className="font-sans text-xs text-[#8A6A52] shrink-0">
                       {cert.issuer}
                     </span>
                   </li>
@@ -429,7 +429,7 @@ export default function App() {
             <div className="lg:col-span-7">
               <div className="border-t border-b border-[rgba(107,66,38,0.22)] divide-y divide-[#D9BF77]">
                 <div className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                  <span className="font-mono text-xs uppercase tracking-wider text-[#8A6A52]">
+                  <span className="font-sans text-xs uppercase tracking-wider text-[#8A6A52]">
                     Email
                   </span>
                   <a
@@ -442,7 +442,7 @@ export default function App() {
                 </div>
 
                 <div className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                  <span className="font-mono text-xs uppercase tracking-wider text-[#8A6A52]">
+                  <span className="font-sans text-xs uppercase tracking-wider text-[#8A6A52]">
                     Phone
                   </span>
                   <a
@@ -455,7 +455,7 @@ export default function App() {
                 </div>
 
                 <div className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                  <span className="font-mono text-xs uppercase tracking-wider text-[#8A6A52]">
+                  <span className="font-sans text-xs uppercase tracking-wider text-[#8A6A52]">
                     LinkedIn
                   </span>
                   <a
@@ -471,7 +471,7 @@ export default function App() {
                 </div>
 
                 <div className="py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                  <span className="font-mono text-xs uppercase tracking-wider text-[#8A6A52]">
+                  <span className="font-sans text-xs uppercase tracking-wider text-[#8A6A52]">
                     GitHub
                   </span>
                   <a
@@ -492,7 +492,7 @@ export default function App() {
       </main>
 
       <footer className="border-t border-[rgba(107,66,38,0.22)] py-8">
-        <div className="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-xs text-[#8A6A52]">
+        <div className="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-sans text-xs text-[#8A6A52]">
           <span>© {new Date().getFullYear()} {PERSONAL_INFO.name}</span>
           <span>{PERSONAL_INFO.location}</span>
         </div>

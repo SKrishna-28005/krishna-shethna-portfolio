@@ -27,7 +27,7 @@ export default function ProjectModal({ project, onClose }) {
       >
         <div className="flex items-start justify-between gap-4 border-b border-[rgba(107,66,38,0.22)] pb-4">
           <div>
-            <p className="font-mono text-xs uppercase tracking-wider text-[#A45A3D]">
+            <p className="font-sans text-xs uppercase tracking-wider text-[#A45A3D]">
               {project.category}
             </p>
             <h3
@@ -54,7 +54,7 @@ export default function ProjectModal({ project, onClose }) {
 
           {project.highlights && project.highlights.length > 0 && (
             <div>
-              <h4 className="font-mono text-xs uppercase tracking-wider text-[#8A6A52] mb-2">
+              <h4 className="font-sans text-xs uppercase tracking-wider text-[#8A6A52] mb-2">
                 Scope &amp; Implementation
               </h4>
               <ul className="space-y-1.5 text-sm text-[#6B4226]">
@@ -69,14 +69,14 @@ export default function ProjectModal({ project, onClose }) {
           )}
 
           <div className="pt-2 border-t border-[rgba(107,66,38,0.22)]">
-            <h4 className="font-mono text-xs uppercase tracking-wider text-[#8A6A52] mb-2.5">
+            <h4 className="font-sans text-xs uppercase tracking-wider text-[#8A6A52] mb-2.5">
               Technologies
             </h4>
             <div className="flex flex-wrap gap-2">
               {project.technologies.map((tech) => (
                 <span
                   key={tech}
-                  className="font-mono text-xs px-2.5 py-1 border border-[rgba(107,66,38,0.22)] bg-[#D9BF77] text-[#6B4226]"
+                  className="font-sans text-xs px-2.5 py-1 border border-[rgba(107,66,38,0.22)] bg-[#D9BF77] text-[#6B4226]"
                 >
                   {tech}
                 </span>
