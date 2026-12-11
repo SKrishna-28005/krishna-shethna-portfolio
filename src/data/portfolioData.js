@@ -231,7 +231,7 @@ export const CERTIFICATIONS = [
 ];
 
 export const ACHIEVEMENTS = [
-  "Maintained a CGPA of 9.68/10 in B.E. Artificial Intelligence and Data Science.",
+  "Maintained a CGPA of 9.68/10 in B.Tech Artificial Intelligence and Data Science.",
   "Participated in Swachh Campus 360 — 24-Hour Hackathon.",
   "Developed multiple AI, machine learning, generative AI, and computer vision projects.",
 ];
