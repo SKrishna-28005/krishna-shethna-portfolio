@@ -502,6 +502,7 @@ export default function App() {
         project={selectedProject}
         onClose={() => setSelectedProject(null)}
       />
+      </div>
     </div>
   );
 }
