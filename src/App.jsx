@@ -119,7 +119,7 @@ export default function App() {
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <a
                   href="#projects"
-                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#F8FAFC] text-[#0F172A] text-sm font-medium hover:bg-[#3B82F6] hover:bg-[#2563EB] text-white transition-colors"
+                  className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#3B82F6] text-white text-sm font-medium hover:bg-[#2563EB] shadow-[0_0_20px_rgba(59,130,246,0.25)] transition-colors"
                 >
                   Explore My Projects
                   <ArrowUpRight className="w-4 h-4" />
