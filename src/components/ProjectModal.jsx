@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { X, ExternalLink, Github } from "lucide-react";
+import { X, ExternalLink } from "lucide-react";
+import { GitHubIcon } from "./BrandIcons";
 
 export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
@@ -113,7 +114,7 @@ export default function ProjectModal({ project, onClose }) {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 text-xs font-medium text-[#F5F7FF] hover:text-[#55B7FF]"
                   >
-                    <Github className="w-4 h-4" />
+                    <GitHubIcon className="w-4 h-4" />
                     GitHub
                   </a>
                 )}

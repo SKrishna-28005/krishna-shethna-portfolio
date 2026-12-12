@@ -13,7 +13,6 @@ import {
   Layers,
   Sparkles,
   ExternalLink,
-  Github,
 } from "lucide-react";
 import Navbar from "./components/Navbar";
 import ProjectModal from "./components/ProjectModal";
@@ -463,7 +462,7 @@ export default function App() {
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-1 text-xs text-[#A9B8CF] hover:text-[#F5F7FF] ml-auto"
                           >
-                            <Github className="w-3.5 h-3.5" />
+                            <GitHubIcon className="w-3.5 h-3.5" />
                             GitHub
                           </a>
                         )}
