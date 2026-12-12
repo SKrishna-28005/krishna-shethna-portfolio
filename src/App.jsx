@@ -271,7 +271,7 @@ export default function App() {
                   initial={{ opacity: 0, scale: 0.96 }}
                   animate={{ opacity: 1, scale: 1 }}
                   transition={{ duration: 0.55, delay: 0.1 }}
-                  className="lg:col-span-5 flex justify-center lg:justify-end"
+                  className="lg:col-span-5 order-first flex justify-center lg:justify-start"
                 >
                   <div className="relative w-64 sm:w-72 lg:w-[320px]">
                     <div
