@@ -419,15 +419,14 @@ export default function App() {
                     viewport={{ once: true, margin: "-60px" }}
                     transition={{ duration: 0.4, delay: idx * 0.05 }}
                     className={`group rounded-2xl bg-[#111C32] border border-white/[0.08] hover:border-[#176BFF]/45 p-6 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 ${
-                      idx === 0 ? "md:col-span-2 lg:grid lg:grid-cols-12 lg:gap-8 lg:items-center" : ""
+                      idx === 0 ? "md:col-span-2" : ""
                     }`}
                   >
-                    <div className={idx === 0 ? "lg:col-span-5 mb-5 lg:mb-0" : "mb-5"}>
-                      <ProjectVisual pattern={project.pattern} number={project.number} />
-                    </div>
-
-                    <div className={idx === 0 ? "lg:col-span-7" : ""}>
-                      <span className="font-mono text-xs text-[#55B7FF]">{project.category}</span>
+                    <div>
+                      <div className="flex items-center justify-between gap-2 mb-2">
+                        <span className="font-mono text-xs text-[#55B7FF]">{project.category}</span>
+                        <span className="font-mono text-xs text-[#A9B8CF]/70">{project.number}</span>
+                      </div>
                       <h3 className="font-display text-xl font-bold text-[#F5F7FF] mt-1 mb-2 group-hover:text-[#55B7FF] transition-colors">
                         {project.title}
                       </h3>
