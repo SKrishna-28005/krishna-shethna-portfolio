@@ -28,151 +28,6 @@ import {
   CERTIFICATIONS,
 } from "./data/portfolioData";
 
-function NeuralBackground() {
-  const canvasRef = useRef(null);
-
-  useEffect(() => {
-    const canvas = canvasRef.current;
-    if (!canvas) return;
-    const ctx = canvas.getContext("2d");
-    let animId;
-    let width = (canvas.width = window.innerWidth);
-    let height = (canvas.height = window.innerHeight);
-
-    const nodes = Array.from({ length: 28 }, () => ({
-      x: Math.random() * width,
-      y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.35,
-      vy: (Math.random() - 0.5) * 0.35,
-    }));
-
-    const draw = () => {
-      ctx.clearRect(0, 0, width, height);
-      for (let i = 0; i < nodes.length; i++) {
-        const a = nodes[i];
-        a.x += a.vx;
-        a.y += a.vy;
-        if (a.x < 0 || a.x > width) a.vx *= -1;
-        if (a.y < 0 || a.y > height) a.vy *= -1;
-
-        ctx.beginPath();
-        ctx.arc(a.x, a.y, 1.5, 0, Math.PI * 2);
-        ctx.fillStyle = "rgba(85, 183, 255, 0.35)";
-        ctx.fill();
-
-        for (let j = i + 1; j < nodes.length; j++) {
-          const b = nodes[j];
-          const dist = Math.hypot(a.x - b.x, a.y - b.y);
-          if (dist < 150) {
-            ctx.beginPath();
-            ctx.moveTo(a.x, a.y);
-            ctx.lineTo(b.x, b.y);
-            ctx.strokeStyle = `rgba(23, 107, 255, ${0.14 * (1 - dist / 150)})`;
-            ctx.lineWidth = 0.8;
-            ctx.stroke();
-          }
-        }
-      }
-      animId = requestAnimationFrame(draw);
-    };
-
-    draw();
-    const onResize = () => {
-      width = canvas.width = window.innerWidth;
-      height = canvas.height = window.innerHeight;
-    };
-    window.addEventListener("resize", onResize);
-    return () => {
-      cancelAnimationFrame(animId);
-      window.removeEventListener("resize", onResize);
-    };
-  }, []);
-
-  return (
-    <canvas
-      ref={canvasRef}
-      aria-hidden="true"
-      className="fixed inset-0 pointer-events-none z-0 opacity-60"
-    />
-  );
-}
-
-function ProjectVisual({ pattern, number }) {
-  const visuals = {
-    forecast: (
-      <div className="flex items-end justify-center gap-2 h-24 w-44">
-        {[35, 52, 46, 68, 60, 84, 96].map((h, i) => (
-          <div
-            key={i}
-            style={{ height: `${h}%` }}
-            className={`flex-1 rounded-t-sm ${
-              i >= 5 ? "bg-[#176BFF]/80 border-t border-[#55B7FF]" : "bg-white/[0.08]"
-            }`}
-          />
-        ))}
-      </div>
-    ),
-    pipeline: (
-      <div className="flex items-center gap-2.5">
-        <span className="px-2.5 py-1.5 rounded border border-white/10 bg-[#080D1A] font-mono text-[10px] text-[#A9B8CF]">
-          DATA
-        </span>
-        <span className="w-6 h-[1px] bg-[#176BFF]" />
-        <span className="px-2.5 py-1.5 rounded border border-[#176BFF]/50 bg-[#176BFF]/15 font-mono text-[10px] text-[#55B7FF]">
-          AUTOML
-        </span>
-        <span className="w-6 h-[1px] bg-[#176BFF]" />
-        <span className="px-2.5 py-1.5 rounded border border-white/10 bg-[#080D1A] font-mono text-[10px] text-[#A9B8CF]">
-          EXPORT
-        </span>
-      </div>
-    ),
-    vision: (
-      <div className="relative w-28 h-20 border border-[#55B7FF]/50 rounded flex items-center justify-center">
-        <span className="font-mono text-[10px] tracking-wider text-[#55B7FF]">CV_DETECT</span>
-      </div>
-    ),
-    rag: (
-      <div className="space-y-2 w-44">
-        <div className="h-2 w-3/4 rounded bg-white/10" />
-        <div className="h-2 w-full rounded bg-white/[0.06]" />
-        <div className="h-2 w-5/6 rounded bg-[#176BFF]/40 border border-[#176BFF]/40" />
-        <div className="h-2 w-2/3 rounded bg-white/[0.06]" />
-      </div>
-    ),
-    campus: (
-      <div className="flex flex-col items-center gap-1.5">
-        <Layers className="w-6 h-6 text-[#55B7FF]" />
-        <span className="font-mono text-[10px] uppercase tracking-widest text-[#A9B8CF]">
-          24h Hackathon
-        </span>
-      </div>
-    ),
-    multimodal: (
-      <div className="flex items-center gap-3">
-        <span className="px-2.5 py-1 rounded border border-[#55B7FF]/40 bg-[#176BFF]/10 font-mono text-[10px] text-[#55B7FF]">
-          CLIP
-        </span>
-        <span className="text-[#A9B8CF] text-xs">+</span>
-        <span className="px-2.5 py-1 rounded border border-[#55B7FF]/40 bg-[#176BFF]/10 font-mono text-[10px] text-[#55B7FF]">
-          BLIP
-        </span>
-      </div>
-    ),
-  };
-
-  return (
-    <div className="relative w-full h-44 rounded-xl bg-[#0B1223] border border-white/[0.07] flex items-center justify-center overflow-hidden group-hover:border-[#176BFF]/40 transition-colors">
-      <div className="transition-transform duration-300 group-hover:scale-105">
-        {visuals[pattern] || visuals.pipeline}
-      </div>
-      <span className="absolute top-3 left-3 font-mono text-[11px] px-2 py-0.5 rounded bg-[#080D1A]/90 border border-white/[0.08] text-[#A9B8CF]">
-        {number}
-      </span>
-    </div>
-  );
-}
-
 export default function App() {
   const [selectedProject, setSelectedProject] = useState(null);
   const [photoError, setPhotoError] = useState(false);
@@ -187,8 +42,6 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div className="relative min-h-screen bg-[#080D1A] text-[#F5F7FF] overflow-x-hidden">
-        <NeuralBackground />
-
         <div className="relative z-10">
           <Navbar />
 
@@ -274,11 +127,7 @@ export default function App() {
                   className="lg:col-span-5 order-first flex justify-center lg:justify-start"
                 >
                   <div className="relative w-64 sm:w-72 lg:w-[320px]">
-                    <div
-                      aria-hidden="true"
-                      className="absolute -inset-3 rounded-3xl bg-[#176BFF]/20 blur-2xl"
-                    />
-                    <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl border border-[#176BFF]/30 bg-[#111C32]">
+                    <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl border border-white/[0.1] bg-[#111C32]">
                       {!photoError ? (
                         <img
                           src={PERSONAL_INFO.photoPath}
