@@ -330,7 +330,7 @@ export default function App() {
                     </h3>
                     <p className="text-sm text-[#A9B8CF] mt-1">{EDUCATION.specialization}</p>
                     <p className="text-xs text-[#A9B8CF]/80 mt-3">
-                      {EDUCATION.institution} · {EDUCATION.location}
+                      {EDUCATION.institution} · {EDUCATION.location} · <span className="whitespace-nowrap">{EDUCATION.batch}</span>
                     </p>
                   </div>
 
@@ -540,9 +540,12 @@ export default function App() {
                 </h3>
                 <p className="text-base text-[#55B7FF] mt-1">{EDUCATION.specialization}</p>
                 <p className="text-sm text-[#A9B8CF] mt-3">{EDUCATION.institution}</p>
-                <div className="inline-flex items-center gap-1.5 text-xs text-[#A9B8CF] mt-2">
-                  <MapPin className="w-3.5 h-3.5 text-[#55B7FF]" />
-                  {EDUCATION.location}
+                <div className="flex flex-wrap items-center gap-4 text-xs text-[#A9B8CF] mt-2">
+                  <span className="inline-flex items-center gap-1.5">
+                    <MapPin className="w-3.5 h-3.5 text-[#55B7FF]" />
+                    {EDUCATION.location}
+                  </span>
+                  <span className="font-mono text-[#55B7FF] whitespace-nowrap">{EDUCATION.batch}</span>
                 </div>
               </div>
             </section>

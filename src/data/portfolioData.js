@@ -265,6 +265,7 @@ export const EDUCATION = {
   specialization: "Artificial Intelligence and Data Science (AI&DS)",
   institution: "Sarvajanik College of Engineering and Technology (SCET)",
   location: "Surat, Gujarat, India",
+  batch: "Batch 2023 - 2027",
 };
 
 export const CERTIFICATIONS = [
