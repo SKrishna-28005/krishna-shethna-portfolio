@@ -51,13 +51,12 @@ export default function App() {
               id="home"
               className="pt-16 pb-20 md:pt-24 md:pb-28 border-b border-white/[0.08]"
             >
-              <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <motion.div
-                  initial={{ opacity: 0, y: 18 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.5 }}
-                  className="lg:col-span-7 space-y-6"
-                >
+              <motion.div
+                initial={{ opacity: 0, y: 18 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5 }}
+                className="max-w-3xl space-y-6"
+              >
                   <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#111C32] border border-[#176BFF]/30 font-mono text-[11px] tracking-wider text-[#55B7FF]">
                     <span className="w-1.5 h-1.5 rounded-full bg-[#176BFF]" />
                     {PERSONAL_INFO.heroLabel}
@@ -118,32 +117,6 @@ export default function App() {
                     </a>
                   </div>
                 </motion.div>
-
-                {/* Portrait */}
-                <motion.div
-                  initial={{ opacity: 0, scale: 0.96 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ duration: 0.55, delay: 0.1 }}
-                  className="lg:col-span-5 order-first flex justify-center lg:justify-start"
-                >
-                  <div className="relative w-64 sm:w-72 lg:w-[320px]">
-                    <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl border border-white/[0.1] bg-[#111C32]">
-                      {!photoError ? (
-                        <img
-                          src={PERSONAL_INFO.photoPath}
-                          alt="Krishna Shethna"
-                          onError={() => setPhotoError(true)}
-                          className="w-full h-full object-cover object-top"
-                        />
-                      ) : (
-                        <div className="w-full h-full flex items-center justify-center p-6 text-center text-sm text-[#A9B8CF]">
-                          Place portrait at public/profile.jpg
-                        </div>
-                      )}
-                    </div>
-                  </div>
-                </motion.div>
-              </div>
             </section>
 
             {/* ABOUT SECTION — BENTO GRID */}
