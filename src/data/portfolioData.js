@@ -15,7 +15,7 @@ export const PERSONAL_INFO = {
   email: "krishnashethna02@gmail.com",
   linkedin: "https://www.linkedin.com/in/krishna-shethna-864a0131a/",
   github: "https://github.com/SKrishna-28005",
-  photoPath: "./profile.jpg",
+  photoPath: "./profile.jpg?v=2",
   resumePath: "./assets/resume.pdf",
   resumeFilename: "Krishna_Shethna_Resume.pdf",
 };
