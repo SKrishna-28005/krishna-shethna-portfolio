@@ -1,6 +1,6 @@
 export const PERSONAL_INFO = {
   name: "Krishna Shethna",
-  brand: "KRISHNA.",
+  brand: "KRISHNA SHETHNA.",
   title: "AI/ML Engineer | Data Science | Intelligent Systems",
   heroLabel: "AI & MACHINE LEARNING DEVELOPER",
   headline: "Building Intelligent Solutions Through AI & Data.",
@@ -11,6 +11,7 @@ export const PERSONAL_INFO = {
     "I enjoy transforming technical concepts into meaningful solutions through experimentation, problem-solving, and hands-on development.",
   ],
   location: "Surat, Gujarat, India",
+  phone: "+91 9662713322",
   email: "krishnashethna02@gmail.com",
   linkedin: "https://www.linkedin.com/in/krishna-shethna-864a0131a/",
   github: "https://github.com/SKrishna-28005",
@@ -23,8 +24,8 @@ export const ABOUT_CARDS = [
   {
     id: "focus",
     label: "PRIMARY FOCUS",
-    title: "AI Engineering",
-    description: "Machine Learning, Generative AI, and Intelligent Applications.",
+    title: "AI/ML Engineering",
+    description: "Machine Learning, Generative AI, Deep Learning , Data Science and Intelligent Applications.",
   },
   {
     id: "development",

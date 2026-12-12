@@ -13,6 +13,7 @@ import {
   Layers,
   Sparkles,
   ExternalLink,
+  Phone,
 } from "lucide-react";
 import Navbar from "./components/Navbar";
 import ProjectModal from "./components/ProjectModal";
@@ -635,6 +636,17 @@ export default function App() {
                   <div>
                     <p className="font-mono text-xs text-[#A9B8CF]">LinkedIn</p>
                     <p className="text-sm font-medium text-[#F5F7FF]">Krishna Shethna</p>
+                  </div>
+                </a>
+
+                <a
+                  href={`tel:${PERSONAL_INFO.phone.replace(/\s+/g, "")}`}
+                  className="rounded-2xl bg-[#111C32] border border-white/[0.08] hover:border-[#176BFF]/40 p-5 flex flex-col justify-between gap-4 transition-colors"
+                >
+                  <Phone className="w-5 h-5 text-[#55B7FF]" />
+                  <div>
+                    <p className="font-mono text-xs text-[#A9B8CF]">Phone</p>
+                    <p className="text-sm font-medium text-[#F5F7FF]">{PERSONAL_INFO.phone}</p>
                   </div>
                 </a>
 
