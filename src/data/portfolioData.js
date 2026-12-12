@@ -1,237 +1,294 @@
 export const PERSONAL_INFO = {
   name: "Krishna Shethna",
-  wordmark: "KRISHNA SHETHNA",
-  designation: "AI & Machine Learning Developer | Data Science",
+  brand: "KRISHNA.",
+  title: "AI/ML Engineer | Data Science | Intelligent Systems",
+  heroLabel: "AI & MACHINE LEARNING DEVELOPER",
+  headline: "Building Intelligent Solutions Through AI & Data.",
+  heroDescription:
+    "I am Krishna Shethna, a B.Tech student specializing in Artificial Intelligence and Data Science. I explore the intersection of Machine Learning, Generative AI, and Data Science to build intelligent solutions for real-world challenges.",
+  aboutParagraphs: [
+    "Hello, I'm Krishna Shethna, currently pursuing a Bachelor of Technology (B.Tech) in Artificial Intelligence and Data Science (AI&DS). I am passionate about developing practical applications using Machine Learning, Computer Vision, Generative AI, and intelligent automation.",
+    "I enjoy transforming technical concepts into meaningful solutions through experimentation, problem-solving, and hands-on development.",
+  ],
   location: "Surat, Gujarat, India",
-  phone: "+91 9662713322",
-  phoneHref: "tel:+919662713322",
   email: "krishnashethna02@gmail.com",
-  emailHref: "mailto:krishnashethna02@gmail.com",
   linkedin: "https://www.linkedin.com/in/krishna-shethna-864a0131a/",
   github: "https://github.com/SKrishna-28005",
-  cgpa: "9.68/10",
-  availability: "Available for AI/ML & Data Science Internships",
-  resumePath: `${import.meta.env.BASE_URL}Krishna_Shethna_Resume.pdf`,
+  photoPath: "./profile.jpg",
+  resumePath: "./assets/resume.pdf",
   resumeFilename: "Krishna_Shethna_Resume.pdf",
-  photoPath: `${import.meta.env.BASE_URL}profile.jpg`,
 };
 
-export const NAV_ITEMS = [
-  { id: "home", label: "Home" },
-  { id: "about", label: "About" },
-  { id: "experience", label: "Experience" },
-  { id: "projects", label: "Projects" },
-  { id: "skills", label: "Skills" },
-  { id: "education", label: "Education" },
-  { id: "certifications", label: "Certifications" },
-  { id: "contact", label: "Contact" },
-];
-
-export const PROJECTS = [
+export const ABOUT_CARDS = [
   {
-    id: "automl-web-app",
-    title: "AutoML Web Application",
-    category: "Machine Learning",
-    summary:
-      "Automated machine learning web application supporting data preprocessing, classification, regression, model evaluation, and model export.",
-    details:
-      "The application simplifies the machine learning workflow by bringing essential model-building capabilities into one platform, allowing users to preprocess tabular datasets, run classification and regression pipelines, evaluate models, and export trained artifacts.",
-    highlights: [
-      "End-to-end preprocessing, training, and evaluation workflow",
-      "Supports both classification and regression tasks",
-      "Includes trained model export for downstream use",
-    ],
-    technologies: [
-      "Python",
-      "Scikit-learn",
-      "Machine Learning",
-      "Data Preprocessing",
-      "Classification",
-      "Regression",
-    ],
+    id: "focus",
+    label: "PRIMARY FOCUS",
+    title: "AI Engineering",
+    description: "Machine Learning, Generative AI, and Intelligent Applications.",
   },
   {
-    id: "ai-digital-twin",
-    title: "AI Digital Twin for Small Businesses",
-    category: "Predictive Analytics and AI",
-    summary:
-      "Business simulation and forecasting solution built on synthetic business data, feature engineering, and XGBoost sales forecasting.",
-    details:
-      "Developed a simulation-based business analysis pipeline encompassing synthetic data generation, data preprocessing, exploratory data analysis, feature engineering, and XGBoost-based sales forecasting.",
-    highlights: [
-      "Synthetic business data generation and exploratory analysis",
-      "Structured feature engineering for tabular forecasting",
-      "Sales forecasting with XGBoost and scenario simulation",
-    ],
-    technologies: [
-      "Python",
-      "Pandas",
-      "NumPy",
-      "XGBoost",
-      "Feature Engineering",
-      "Data Analysis",
-    ],
+    id: "development",
+    label: "DEVELOPMENT",
+    title: "Practical Implementation",
+    description: "Building AI-powered applications, automation workflows, and data-driven solutions.",
   },
   {
-    id: "student-exam-assistant",
-    title: "Student Exam Assistant",
-    category: "Generative AI and RAG",
-    summary:
-      "Retrieval-Augmented Generation assistant designed to provide context-aware answers grounded in educational reference material.",
-    details:
-      "Combines document retrieval and language-model response generation to connect relevant study material with student questions for focused exam preparation and knowledge lookup.",
-    highlights: [
-      "Document retrieval over educational reference content",
-      "Context-aware LLM response generation",
-      "Structured for exam preparation and rapid study lookup",
-    ],
-    technologies: ["Python", "RAG", "LLMs", "NLP", "Document Retrieval"],
-  },
-  {
-    id: "forest-fire-prediction",
-    title: "Forest Fire Prediction",
-    category: "Computer Vision and Environmental AI",
-    summary:
-      "Image-based forest-fire detection system applying computer vision and machine learning for environmental monitoring.",
-    details:
-      "Applies image analysis and machine learning concepts to identify potential fire events from imagery, translating an environmental safety problem into an automated detection workflow.",
-    highlights: [
-      "Image-based detection of potential fire events",
-      "Applies computer vision and machine learning pipelines",
-      "Built for early environmental safety monitoring",
-    ],
-    technologies: [
-      "Python",
-      "Computer Vision",
-      "Machine Learning",
-      "Image Analysis",
-    ],
-  },
-  {
-    id: "swachh-campus-360",
-    title: "Swachh Campus 360",
-    category: "Smart Campus Innovation and Hackathon",
-    summary:
-      "24-hour hackathon initiative centered on smart campus innovation.",
-    details:
-      "Participated in the Swachh Campus 360 24-hour hackathon as a campus-focused innovation initiative. Technical scope and deliverables remain intentionally editable until verified documentation is added.",
-    highlights: [
-      "24-hour hackathon participation",
-      "Campus-focused innovation initiative",
-    ],
-    technologies: ["24-Hour Hackathon", "Smart Campus Innovation"],
+    id: "interests",
+    label: "INTERESTS",
+    title: "Emerging Technologies",
+    description: "LLMs, Computer Vision, NLP, and Deep Learning.",
   },
 ];
 
 export const EXPERIENCES = [
   {
+    company: "Param Tech",
+    role: "AI Assistant Developer Intern",
+    program: "Project: LeadX Pro AI",
+    duration: "Six-week internship",
+    responsibilities: [
+      "AI integration and prompt engineering.",
+      "Background workers, web scraping, and automation.",
+      "NLP functionality and API development.",
+      "Sales research workflow automation.",
+    ],
+  },
+  {
+    company: "BharatCares",
     role: "AI Automation and Intelligent Solutions Intern",
-    organization: "BharatCares — IBM SkillsBuild Internship",
-    period: "22 June 2026 – 31 July 2026",
-    points: [
-      "Completed a six-week internship focused on AI Automation and Intelligent Solutions.",
-      "Gained practical exposure to applying AI concepts to automation and intelligent-solution use cases.",
-      "Completed in association with AICTE and IBM SkillsBuild (Certificate ID: BHIBMAC11031).",
+    program: "IBM SkillsBuild Internship (AICTE)",
+    duration: "22 June 2026 – 31 July 2026",
+    responsibilities: [
+      "Six-week internship focused on AI Automation and Intelligent Solutions.",
+      "Practical exposure to AI applications and automation workflows.",
     ],
   },
   {
-    role: "AI Engineer Intern",
-    organization: "Param Tech",
-    period: "Six-week internship",
-    points: [
-      "Built and maintained Python-based AI modules.",
-      "Contributed to AI LeadScraper, an AI-based lead-generation and data-extraction workflow.",
-      "Supported a defined component of Cubicasa, a live project, gaining real-world software delivery experience.",
-      "Applied problem-solving and software-development skills to support scalable AI solutions.",
+    company: "AI Club",
+    role: "Technical Head",
+    program: "Student Technical Community",
+    duration: "Leadership Role",
+    responsibilities: [
+      "Technical leadership and event coordination.",
+      "Organizing AI-related activities and student community involvement.",
     ],
   },
+];
+
+export const PROJECTS = [
   {
-    role: "AI Instructor",
-    organization: "College Outreach Initiative — C. C. Shah School",
-    period: "Outreach Initiative",
-    points: [
-      "Delivered instruction in Introduction to AI as part of a subject offered through Sarvajanik College of Engineering and Technology.",
-      "Explained foundational artificial intelligence concepts and practical applications to learners.",
+    id: "ai-digital-twin",
+    number: "01",
+    title: "AI Digital Twin for Small Businesses",
+    category: "AI & Predictive Analytics",
+    description:
+      "An AI-powered business simulation framework combining synthetic retail data, exploratory data analysis, feature engineering, and XGBoost-based sales forecasting.",
+    highlights: [
+      "50 stores and 365 days of synthetic data",
+      "Data preprocessing & rolling averages",
+      "Feature engineering & XGBoost forecasting",
+      "MAPE and WMAPE evaluation & business simulation",
     ],
+    technologies: ["Python", "Pandas", "NumPy", "XGBoost"],
+    githubUrl: null,
+    liveUrl: null,
+    pattern: "forecast",
+    details: {
+      problem:
+        "Small businesses often lack structured forecasting tools to simulate how inventory, pricing, and operational decisions impact sales.",
+      solution:
+        "Built an AI-powered business simulation framework combining synthetic retail data across 50 stores and 365 days, exploratory data analysis, rolling-average feature engineering, and XGBoost forecasting.",
+      workflow:
+        "Synthetic Data Generation → Preprocessing & EDA → Feature Engineering (Rolling Averages) → XGBoost Forecasting → MAPE/WMAPE Evaluation.",
+    },
+  },
+  {
+    id: "automl-web-app",
+    number: "02",
+    title: "AutoML Web Application",
+    category: "Machine Learning Platform",
+    description:
+      "An automated machine learning platform simplifying preprocessing, classification, regression, model evaluation, and downloadable trained models.",
+    highlights: [
+      "Dataset upload & preprocessing",
+      "Feature selection",
+      "Classification and regression",
+      "F1-score and RMSE evaluation & model export",
+    ],
+    technologies: ["Python", "Scikit-learn", "React"],
+    githubUrl: null,
+    liveUrl: null,
+    pattern: "pipeline",
+    details: {
+      problem:
+        "Building and evaluating baseline machine learning models requires repetitive boilerplate for preprocessing, splitting, and metric comparison.",
+      solution:
+        "Developed an automated machine learning web application supporting dataset upload, preprocessing, feature selection, classification/regression training, F1-score & RMSE evaluation, and model export.",
+      workflow:
+        "Dataset Upload → Automated Preprocessing → Feature Selection → Model Training → F1 / RMSE Evaluation → Export Trained Model.",
+    },
+  },
+  {
+    id: "forest-fire-prediction",
+    number: "03",
+    title: "Forest Fire Prediction",
+    category: "Computer Vision / Environmental AI",
+    description:
+      "A machine learning and computer vision project focused on forest fire prediction and detection.",
+    highlights: [
+      "Image-based fire detection",
+      "Computer vision & ML classification",
+      "Early warning environmental monitoring",
+    ],
+    technologies: ["Python", "Computer Vision", "Machine Learning"],
+    githubUrl: null,
+    liveUrl: null,
+    pattern: "vision",
+    details: {
+      problem:
+        "Forest fires spread rapidly when undetected, making early visual identification critical for environmental protection.",
+      solution:
+        "Built an image-based computer vision and machine learning model to analyze visual inputs and detect potential forest fire events early.",
+      workflow:
+        "Image Input → Preprocessing & Feature Extraction → ML/CV Classification → Fire Detection Alert.",
+    },
+  },
+  {
+    id: "rag-student-assistant",
+    number: "04",
+    title: "RAG-Based Student Assistant",
+    category: "Generative AI / RAG",
+    description:
+      "An AI-powered educational assistant using retrieval-augmented generation to provide context-aware answers from relevant academic information.",
+    highlights: [
+      "Document retrieval pipeline",
+      "Context-aware LLM responses",
+      "Academic exam & study support",
+    ],
+    technologies: ["Python", "RAG", "LLMs", "NLP"],
+    githubUrl: null,
+    liveUrl: null,
+    pattern: "rag",
+    details: {
+      problem:
+        "Students need fast, accurate, and grounded answers from large volumes of academic reference material.",
+      solution:
+        "Designed a Retrieval-Augmented Generation (RAG) assistant that pairs semantic document retrieval with LLM response generation.",
+      workflow:
+        "Academic Documents → Chunking & Indexing → Semantic Retrieval → Context-Aware LLM Answer.",
+    },
+  },
+  {
+    id: "swachh-campus-360",
+    number: "05",
+    title: "Swachh Campus 360",
+    category: "Smart Campus / Hackathon",
+    description:
+      "A smart campus cleanliness and sustainability project developed as part of the Swachh Campus 360 24-hour hackathon.",
+    highlights: [
+      "24-hour hackathon initiative",
+      "Smart campus cleanliness & sustainability focus",
+    ],
+    technologies: ["Smart Campus", "24-Hour Hackathon"],
+    githubUrl: null,
+    liveUrl: null,
+    pattern: "campus",
+    details: {
+      problem:
+        "Maintaining campus cleanliness and sustainability requires coordinated reporting and smart monitoring.",
+      solution:
+        "Participated in the Swachh Campus 360 24-Hour Hackathon to design a smart-campus cleanliness and sustainability initiative.",
+      workflow:
+        "Campus Issue Identification → Smart Reporting Concept → Sustainability Workflow.",
+    },
+  },
+  {
+    id: "ai-product-intelligence",
+    number: "06",
+    title: "AI Product Intelligence",
+    category: "Multimodal AI / Vision-Language",
+    description:
+      "An AI-based product intelligence project exploring image and text understanding using CLIP and BLIP.",
+    highlights: [
+      "Multimodal image & text understanding",
+      "Semantic product matching",
+    ],
+    technologies: ["Python", "CLIP", "BLIP", "Computer Vision"],
+    githubUrl: null,
+    liveUrl: null,
+    pattern: "multimodal",
+    details: {
+      problem:
+        "Simple keyword search often misses relevant products when users search with natural descriptions or visual references.",
+      solution:
+        "Explored multimodal product intelligence using CLIP and BLIP for joint image and text understanding.",
+      workflow:
+        "Image / Text Query → CLIP & BLIP Embeddings → Semantic Similarity Matching.",
+    },
   },
 ];
 
 export const SKILL_CATEGORIES = [
   {
-    title: "Programming Languages",
-    items: ["Python", "Java", "C", "R (Basic)"],
+    category: "Programming",
+    skills: ["Python", "JavaScript"],
   },
   {
-    title: "Machine Learning",
-    items: [
-      "Machine Learning",
-      "Deep Learning",
-      "Computer Vision",
-      "Model Development",
-      "Scikit-learn",
-    ],
+    category: "Machine Learning",
+    skills: ["Scikit-learn", "XGBoost", "Feature Engineering", "Model Evaluation"],
   },
   {
-    title: "Generative AI",
-    items: [
-      "Generative AI",
-      "Transformers",
-      "Hugging Face",
-      "LangChain",
-      "AI Agents",
-      "RAG",
-      "LLMs",
-    ],
+    category: "Deep Learning",
+    skills: ["CNN", "Neural Networks"],
   },
   {
-    title: "Frameworks & Libraries",
-    items: ["TensorFlow", "PyTorch", "OpenCV", "MediaPipe", "NumPy", "Pandas"],
+    category: "Generative AI",
+    skills: ["LLMs", "RAG", "Prompt Engineering"],
   },
   {
-    title: "Tools & Platforms",
-    items: [
-      "Git",
-      "GitHub",
-      "VS Code",
-      "Jupyter Notebook",
-      "Google Colab",
-      "Kaggle",
-    ],
+    category: "NLP",
+    skills: ["Natural Language Processing", "Transformers"],
+  },
+  {
+    category: "Data Science",
+    skills: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Power BI"],
+  },
+  {
+    category: "Development",
+    skills: ["Flask", "FastAPI", "REST APIs", "Git", "GitHub", "Web Scraping", "Automation"],
   },
 ];
 
 export const EDUCATION = {
-  degree: "Bachelor of Engineering in Artificial Intelligence and Data Science",
-  institution: "Sarvajanik College of Engineering and Technology, Surat",
-  duration: "2023–2027",
-  cgpa: "9.68/10",
+  degree: "Bachelor of Technology (B.Tech)",
+  specialization: "Artificial Intelligence and Data Science (AI&DS)",
+  institution: "Sarvajanik College of Engineering and Technology (SCET)",
+  location: "Surat, Gujarat, India",
 };
 
 export const CERTIFICATIONS = [
   {
-    name: "AI Automation and Intelligent Solutions Internship (ID: BHIBMAC11031)",
-    issuer: "IBM SkillsBuild · BharatCares · AICTE",
-  },
-  {
-    name: "Generative AI",
-    issuer: "IBM SkillsBuild",
-  },
-  {
-    name: "Large Language Models",
-    issuer: "IBM SkillsBuild",
-  },
-  {
-    name: "Introduction to Internet of Things (86%)",
+    title: "NPTEL — Introduction to Internet of Things (86%)",
     issuer: "NPTEL",
   },
   {
-    name: "AI Skills Fest 2026",
-    issuer: "AI Skills Fest",
+    title: "AI Automation and Intelligent Solutions Internship",
+    issuer: "IBM SkillsBuild, BharatCares & AICTE",
   },
-];
-
-export const ACHIEVEMENTS = [
-  "Maintained a CGPA of 9.68/10 in B.Tech Artificial Intelligence and Data Science.",
-  "Participated in Swachh Campus 360 — 24-Hour Hackathon.",
-  "Developed multiple AI, machine learning, generative AI, and computer vision projects.",
+  {
+    title: "Generative AI & Large Language Models (LLMs)",
+    issuer: "IBM SkillsBuild",
+  },
+  {
+    title: "AI Skills Fest 2026",
+    issuer: "Technical Event Participation",
+  },
+  {
+    title: "AI Club — Technical Head",
+    issuer: "Sarvajanik College of Engineering and Technology",
+  },
+  {
+    title: "Swachh Campus 360 — 24-Hour Hackathon",
+    issuer: "Hackathon Participation",
+  },
 ];

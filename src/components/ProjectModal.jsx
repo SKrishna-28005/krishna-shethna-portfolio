@@ -1,90 +1,138 @@
 import { useEffect } from "react";
-import { X } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
+import { X, ExternalLink, Github } from "lucide-react";
 
 export default function ProjectModal({ project, onClose }) {
   useEffect(() => {
-    if (!project) return;
-    const onKeyDown = (e) => {
+    const onKey = (e) => {
       if (e.key === "Escape") onClose();
     };
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [project, onClose]);
-
-  if (!project) return null;
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [onClose]);
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/45 p-4"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="project-modal-title"
-      onClick={onClose}
-    >
-      <div
-        className="w-full max-w-2xl bg-[#0F172A] border border-[rgba(59,130,246,0.2)] p-6 sm:p-8 shadow-lg"
-        onClick={(e) => e.stopPropagation()}
-      >
-        <div className="flex items-start justify-between gap-4 border-b border-[rgba(59,130,246,0.2)] pb-4">
-          <div>
-            <p className="font-sans text-xs uppercase tracking-wider text-[#3B82F6]">
-              {project.category}
-            </p>
-            <h3
-              id="project-modal-title"
-              className="font-display text-3xl text-[#F8FAFC] mt-1"
-            >
-              {project.title}
-            </h3>
-          </div>
-          <button
-            type="button"
-            onClick={onClose}
-            aria-label="Close project details"
-            className="p-1.5 text-[#94A3B8] hover:text-[#F8FAFC] transition-colors cursor-pointer"
+    <AnimatePresence>
+      {project && (
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          exit={{ opacity: 0 }}
+          onClick={onClose}
+          className="fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4"
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="modal-title"
+        >
+          <motion.div
+            initial={{ opacity: 0, scale: 0.96, y: 10 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.96, y: 10 }}
+            transition={{ duration: 0.2 }}
+            onClick={(e) => e.stopPropagation()}
+            className="w-full max-w-2xl rounded-2xl border border-[#176BFF]/25 bg-[#111C32] p-6 sm:p-8 shadow-2xl max-h-[85vh] overflow-y-auto"
           >
-            <X className="w-5 h-5" />
-          </button>
-        </div>
-
-        <div className="mt-5 space-y-5">
-          <p className="text-sm sm:text-base leading-relaxed text-[#F8FAFC]">
-            {project.details}
-          </p>
-
-          {project.highlights && project.highlights.length > 0 && (
-            <div>
-              <h4 className="font-sans text-xs uppercase tracking-wider text-[#94A3B8] mb-2">
-                Scope &amp; Implementation
-              </h4>
-              <ul className="space-y-1.5 text-sm text-[#F8FAFC]">
-                {project.highlights.map((item, idx) => (
-                  <li key={idx} className="flex items-start gap-2.5">
-                    <span className="mt-2 w-1 h-1 bg-[#3B82F6] hover:bg-[#2563EB] text-white shrink-0" />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-
-          <div className="pt-2 border-t border-[rgba(59,130,246,0.2)]">
-            <h4 className="font-sans text-xs uppercase tracking-wider text-[#94A3B8] mb-2.5">
-              Technologies
-            </h4>
-            <div className="flex flex-wrap gap-2">
-              {project.technologies.map((tech) => (
-                <span
-                  key={tech}
-                  className="font-sans text-xs px-2.5 py-1 border border-[rgba(59,130,246,0.2)] bg-[#1E293B] text-[#F8FAFC]"
-                >
-                  {tech}
+            <div className="flex items-start justify-between gap-4 mb-5">
+              <div>
+                <span className="font-mono text-xs text-[#55B7FF]">
+                  {project.number} / {project.category}
                 </span>
-              ))}
+                <h3
+                  id="modal-title"
+                  className="font-display text-2xl font-bold text-[#F5F7FF] mt-1"
+                >
+                  {project.title}
+                </h3>
+              </div>
+              <button
+                type="button"
+                onClick={onClose}
+                aria-label="Close modal"
+                className="p-2 rounded-lg text-[#A9B8CF] hover:text-[#F5F7FF] hover:bg-white/[0.06] transition-colors cursor-pointer"
+              >
+                <X className="w-5 h-5" />
+              </button>
             </div>
-          </div>
-        </div>
-      </div>
-    </div>
+
+            <div className="space-y-5 text-sm text-[#A9B8CF] leading-relaxed">
+              <div>
+                <h4 className="font-mono text-xs uppercase tracking-wider text-[#55B7FF] mb-1.5">
+                  Problem Statement
+                </h4>
+                <p>{project.details.problem}</p>
+              </div>
+
+              <div>
+                <h4 className="font-mono text-xs uppercase tracking-wider text-[#55B7FF] mb-1.5">
+                  Solution
+                </h4>
+                <p>{project.details.solution}</p>
+              </div>
+
+              <div>
+                <h4 className="font-mono text-xs uppercase tracking-wider text-[#55B7FF] mb-1.5">
+                  Workflow
+                </h4>
+                <p className="font-mono text-xs text-[#F5F7FF] bg-[#080D1A] p-3 rounded-lg border border-white/[0.08]">
+                  {project.details.workflow}
+                </p>
+              </div>
+
+              <div>
+                <h4 className="font-mono text-xs uppercase tracking-wider text-[#55B7FF] mb-2">
+                  Highlights
+                </h4>
+                <ul className="space-y-1.5">
+                  {project.highlights.map((h, i) => (
+                    <li key={i} className="flex items-start gap-2 text-[#F5F7FF]/90">
+                      <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-[#176BFF] shrink-0" />
+                      <span>{h}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center justify-between gap-4 pt-6 mt-6 border-t border-white/[0.08]">
+              <div className="flex flex-wrap gap-1.5">
+                {project.technologies.map((tech) => (
+                  <span
+                    key={tech}
+                    className="font-mono text-[11px] px-2.5 py-1 rounded-md bg-[#080D1A] border border-white/[0.08] text-[#A9B8CF]"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+
+              <div className="flex items-center gap-3">
+                {project.githubUrl && (
+                  <a
+                    href={project.githubUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs font-medium text-[#F5F7FF] hover:text-[#55B7FF]"
+                  >
+                    <Github className="w-4 h-4" />
+                    GitHub
+                  </a>
+                )}
+                {project.liveUrl && (
+                  <a
+                    href={project.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs font-medium text-[#55B7FF] hover:underline"
+                  >
+                    <ExternalLink className="w-4 h-4" />
+                    Live Demo
+                  </a>
+                )}
+              </div>
+            </div>
+          </motion.div>
+        </motion.div>
+      )}
+    </AnimatePresence>
   );
 }
