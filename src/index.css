@@ -9,8 +9,8 @@
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #080D1A;
-    color: #F5F7FF;
+    background-color: #FAF7F0;
+    color: #1F1F1F;
     font-family: var(--font-sans);
   }
 
@@ -24,13 +24,13 @@
     width: 8px;
   }
   ::-webkit-scrollbar-track {
-    background: #080D1A;
+    background: #FAF7F0;
   }
   ::-webkit-scrollbar-thumb {
     background: #1E293B;
     border-radius: 4px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #176BFF;
+    background: #C8A97E;
   }
 }

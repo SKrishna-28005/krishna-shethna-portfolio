@@ -50,8 +50,8 @@ export default function Navbar() {
     <header
       className={`sticky top-0 z-50 transition-colors duration-300 ${
         scrolled
-          ? "bg-[#080D1A]/85 backdrop-blur-md border-b border-white/[0.08]"
-          : "bg-[#080D1A]/60 backdrop-blur-sm border-b border-transparent"
+          ? "bg-[#FAF7F0]/85 backdrop-blur-md border-b border-[#1F1F1F]/10"
+          : "bg-[#FAF7F0]/60 backdrop-blur-sm border-b border-transparent"
       }`}
     >
       <nav
@@ -64,7 +64,7 @@ export default function Navbar() {
             e.preventDefault();
             scrollTo("home");
           }}
-          className="font-display font-bold text-lg tracking-tight text-[#F5F7FF]"
+          className="font-display font-bold text-lg tracking-tight text-[#1F1F1F]"
         >
           {PERSONAL_INFO.brand}
         </a>
@@ -81,7 +81,7 @@ export default function Navbar() {
                     scrollTo(link.id);
                   }}
                   className={`text-xs font-medium transition-colors py-1 ${
-                    isActive ? "text-[#F5F7FF]" : "text-[#A9B8CF] hover:text-[#F5F7FF]"
+                    isActive ? "text-[#1F1F1F]" : "text-[#57534E] hover:text-[#1F1F1F]"
                   }`}
                 >
                   {link.label}
@@ -89,7 +89,7 @@ export default function Navbar() {
                 {isActive && (
                   <motion.span
                     layoutId="nav-active-pill"
-                    className="absolute left-0 right-0 -bottom-1 h-[2px] bg-[#176BFF] rounded-full"
+                    className="absolute left-0 right-0 -bottom-1 h-[2px] bg-[#C8A97E] rounded-full"
                     transition={{ type: "spring", stiffness: 380, damping: 30 }}
                   />
                 )}
@@ -103,7 +103,7 @@ export default function Navbar() {
           onClick={() => setMobileOpen((p) => !p)}
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileOpen}
-          className="lg:hidden p-2 -mr-2 text-[#A9B8CF] hover:text-[#F5F7FF]"
+          className="lg:hidden p-2 -mr-2 text-[#57534E] hover:text-[#1F1F1F]"
         >
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
@@ -116,7 +116,7 @@ export default function Navbar() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -8 }}
             transition={{ duration: 0.18 }}
-            className="lg:hidden bg-[#0B1223] border-b border-white/[0.08] px-6 py-4"
+            className="lg:hidden bg-[#FFFFFF] border-b border-[#1F1F1F]/10 px-6 py-4"
           >
             <ul className="flex flex-col gap-3">
               {NAV_LINKS.map((link) => (
@@ -129,8 +129,8 @@ export default function Navbar() {
                     }}
                     className={`block py-1 text-sm ${
                       active === link.id
-                        ? "text-[#55B7FF] font-medium"
-                        : "text-[#A9B8CF] hover:text-[#F5F7FF]"
+                        ? "text-[#9A7B4F] font-medium"
+                        : "text-[#57534E] hover:text-[#1F1F1F]"
                     }`}
                   >
                     {link.label}
