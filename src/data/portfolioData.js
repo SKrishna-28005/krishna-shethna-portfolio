@@ -2,13 +2,13 @@ export const PERSONAL_INFO = {
   name: "Krishna Shethna",
   brand: "KRISHNA SHETHNA.",
   title: "AI/ML Engineer | Data Science | Intelligent Systems",
-  heroLabel: "AI & MACHINE LEARNING DEVELOPER",
-  headline: "Building Intelligent Solutions Through AI & Data.",
+  heroLabel: "B.TECH AI & DATA SCIENCE · SCET SURAT",
+  headline: "Building practical AI systems, data pipelines, and automation tools.",
   heroDescription:
-    "I am Krishna Shethna, a B.Tech student specializing in Artificial Intelligence and Data Science. I explore the intersection of Machine Learning, Generative AI, and Data Science to build intelligent solutions for real-world challenges.",
+    "I'm Krishna Shethna, a B.Tech student in Artificial Intelligence and Data Science. I build machine learning models, retrieval-augmented generation (RAG) tools, and Python automation workflows.",
   aboutParagraphs: [
-    "Hello, I'm Krishna Shethna, currently pursuing a Bachelor of Technology (B.Tech) in Artificial Intelligence and Data Science (AI&DS). I am passionate about developing practical applications using Machine Learning, Computer Vision, Generative AI, and intelligent automation.",
-    "I enjoy transforming technical concepts into meaningful solutions through experimentation, problem-solving, and hands-on development.",
+    "I'm pursuing a Bachelor of Technology (B.Tech) in Artificial Intelligence and Data Science at Sarvajanik College of Engineering and Technology (SCET), Surat.",
+    "Most of my learning comes from building real projects and working on internship deliverables—from sales forecasting with XGBoost and automated ML web apps to Python-based lead extraction and API integrations.",
   ],
   location: "Surat, Gujarat, India",
   phone: "+91 9662713322",
