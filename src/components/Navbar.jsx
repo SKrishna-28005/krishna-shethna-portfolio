@@ -98,17 +98,6 @@ export default function Navbar() {
           })}
         </ul>
 
-        <div className="hidden lg:flex items-center">
-          <a
-            href={PERSONAL_INFO.resumePath}
-            download={PERSONAL_INFO.resumeFilename}
-            className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#176BFF] hover:bg-[#176BFF]/90 text-[#F5F7FF] text-xs font-medium transition-colors"
-          >
-            <Download className="w-3.5 h-3.5" />
-            Resume
-          </a>
-        </div>
-
         <button
           type="button"
           onClick={() => setMobileOpen((p) => !p)}
@@ -148,16 +137,6 @@ export default function Navbar() {
                   </a>
                 </li>
               ))}
-              <li className="pt-2 border-t border-white/[0.08]">
-                <a
-                  href={PERSONAL_INFO.resumePath}
-                  download={PERSONAL_INFO.resumeFilename}
-                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#176BFF] text-[#F5F7FF] text-xs font-medium"
-                >
-                  <Download className="w-3.5 h-3.5" />
-                  Download Resume
-                </a>
-              </li>
             </ul>
           </motion.div>
         )}

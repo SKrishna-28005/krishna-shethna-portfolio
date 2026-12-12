@@ -649,18 +649,6 @@ export default function App() {
                     <p className="text-sm font-medium text-[#F5F7FF]">{PERSONAL_INFO.phone}</p>
                   </div>
                 </a>
-
-                <a
-                  href={PERSONAL_INFO.resumePath}
-                  download={PERSONAL_INFO.resumeFilename}
-                  className="rounded-2xl bg-[#111C32] border border-white/[0.08] hover:border-[#176BFF]/40 p-5 flex flex-col justify-between gap-4 transition-colors"
-                >
-                  <Download className="w-5 h-5 text-[#55B7FF]" />
-                  <div>
-                    <p className="font-mono text-xs text-[#A9B8CF]">Resume</p>
-                    <p className="text-sm font-medium text-[#F5F7FF]">Download PDF</p>
-                  </div>
-                </a>
               </div>
             </section>
           </main>
